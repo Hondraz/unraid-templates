@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>Dispecinksim</Name>
+  <Repository>ghcr.io/hondraz/dispecinksim:latest</Repository>
+  <Registry>https://ghcr.io</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Hondraz/Dispecinksim/issues</Support>
+  <Project>https://github.com/Hondraz/Dispecinksim</Project>
+  <Overview>EN: Web dispatch simulator game for the Integrated Rescue System of the Moravian-Silesian Region, in the style of 112 Operator. Take text emergency calls, dispatch ambulance, fire and police units on a 3D map, decide on hospital transport and get a shift score report. Play one service while bots cover the rest. Interface in English and Czech. Demo: https://dispecink.hondrazlab.fun[br][br]CZ: Webová simulační hra dispečinku IZS Moravskoslezského kraje ve stylu 112 Operator. Přijímejte textové tísňové hovory, vysílejte jednotky ZZS, HZS a PČR na 3D mapě, rozhodujte o transportu do nemocnice a na konci směny dostanete report se skóre. Hrajete jednu složku, zbytek doplní boti. Rozhraní v angličtině i češtině. Demo: https://dispecink.hondrazlab.fun</Overview>
+  <Category>GameServers:</Category>
+  <WebUI>http://[IP]:[PORT:8091]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/Hondraz/unraid-templates/main/templates/dispecinksim.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Hondraz/Dispecinksim/main/assets/icon.svg</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Description>EN: Requires a MariaDB/MySQL database. Set DB_HOST, DB_NAME, DB_USER and DB_PASS to your database; migrations run automatically on first start.[br][br]CZ: Vyžaduje MariaDB/MySQL databázi. Nastavte DB_HOST, DB_NAME, DB_USER a DB_PASS na svou databázi; migrace proběhnou automaticky při prvním startu.</Description>
+  <Config Name="WebUI Port" Target="80" Default="8091" Mode="tcp" Description="Port webového rozhraní / Web interface port" Type="Port" Display="always" Required="true" Mask="false">8091</Config>
+  <Config Name="DB_HOST" Target="DB_HOST" Default="mariadb" Mode="" Description="Host MariaDB/MySQL databáze / MariaDB/MySQL database host" Type="Variable" Display="always" Required="true" Mask="false">mariadb</Config>
+  <Config Name="DB_PORT" Target="DB_PORT" Default="3306" Mode="" Description="Port databáze / Database port" Type="Variable" Display="advanced" Required="false" Mask="false">3306</Config>
+  <Config Name="DB_NAME" Target="DB_NAME" Default="dispecink_izs_msk" Mode="" Description="Název databáze / Database name" Type="Variable" Display="always" Required="true" Mask="false">dispecink_izs_msk</Config>
+  <Config Name="DB_USER" Target="DB_USER" Default="dispecink" Mode="" Description="Uživatel databáze / Database user" Type="Variable" Display="always" Required="true" Mask="false">dispecink</Config>
+  <Config Name="DB_PASS" Target="DB_PASS" Default="" Mode="" Description="Heslo databáze / Database password" Type="Variable" Display="always" Required="true" Mask="true"/>
+</Container>

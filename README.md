@@ -21,7 +21,7 @@
   <a href="#-english">🇬🇧 English</a> ·
   <a href="#-česky">🇨🇿 Česky</a> ·
   <a href="#-apps--aplikace">📦 Apps / Aplikace</a> ·
-  <a href="#-install--instalace">🚀 Install / Instalace</a> · <a href="https://hondrazlab.fun">🌐 Website / Web</a> · <a href="https://discord.gg/Asq8dr9Zqz">💬 Discord</a>
+  <a href="#-install--instalace">🚀 Install / Instalace</a>
 </p>
 
 ---
@@ -33,6 +33,8 @@
 | 🚀 **VERSE-TRADE** | Self-hosted Star Citizen trading command center — cargo routes from UEX data, missions, capital, warehouses, Market Watch and Datarunner reports. | Vlastní obchodní centrum pro Star Citizen — trasy z UEX dat, mise, kapitál, sklady, Market Watch a Datarunner reporty. | [GitHub](https://github.com/Hondraz/VERSE-TRADE) · [Template](templates/verse-trade.xml) |
 | 🎁 **OpenAdvent** | Small self-hosted advent calendar — one surprise door per day with a letter, hiding-place clue, voucher, riddle or photo/video link. | Malý self-hosted adventní kalendář — každý den jedno překvapení s dopisem, nápovědou ke schovce, poukazem, hádankou nebo odkazem na fotku/video. | [GitHub](https://github.com/Hondraz/OpenAdvent) · [Template](templates/openadvent.xml) |
 
+| 🚑 **Dispecinksim** | Web dispatch simulator for the Integrated Rescue System of the Moravian-Silesian Region — text calls, 3D map, ambulance/fire/police units and shift score. Demo at dispecink.hondrazlab.fun. | Webový simulátor dispečinku IZS Moravskoslezského kraje — textové hovory, 3D mapa, jednotky ZZS/HZS/PČR a skóre směny. Demo na dispecink.hondrazlab.fun. | [GitHub](https://github.com/Hondraz/Dispecinksim) · [Demo](https://dispecink.hondrazlab.fun) · [Template](templates/dispecinksim.xml) |
+
 ---
 
 ## 🇬🇧 English
@@ -41,7 +43,7 @@ This repository contains Unraid Docker templates for my open source apps.
 Add it once and all apps appear in **Apps** on your Unraid server, with
 updates delivered through GHCR container images the usual Unraid way.
 
-Both apps are self-hosted, single-owner, and available in English and Czech.
+All apps are self-hosted, single-owner, and available in English and Czech.
 Your data stays in the appdata folder on your server — back it up regularly.
 
 ## 🇨🇿 Česky
@@ -50,7 +52,7 @@ Tento repozitář obsahuje Unraid Docker šablony pro moje open source aplikace.
 Přidáte ho jednou a všechny aplikace se objeví v **Apps** na vašem Unraid
 serveru, aktualizace chodí přes GHCR image obvyklým unraidovským způsobem.
 
-Obě aplikace jsou self-hosted, pro jednoho vlastníka a v angličtině i češtině.
+Všechny aplikace jsou self-hosted, pro jednoho vlastníka a v angličtině i češtině.
 Data zůstávají v appdata složce na vašem serveru — pravidelně ji zálohujte.
 
 ---
@@ -66,8 +68,8 @@ Data zůstávají v appdata složce na vašem serveru — pravidelně ji zálohu
    https://github.com/Hondraz/unraid-templates
    ```
 
-3. Save the settings, return to **Apps** and search for **VERSE-TRADE**
-   or **OpenAdvent**.
+3. Save the settings, return to **Apps** and search for **VERSE-TRADE**,
+   **OpenAdvent** or **Dispecinksim**.
 4. Click **Install**, check the port and appdata path, then **Apply**.
 5. Open the WebUI and finish first-time setup with the one-time token
    from `setup-token.txt` in the appdata folder.
@@ -83,8 +85,8 @@ Updates appear in the Docker tab whenever a new image is published.
    https://github.com/Hondraz/unraid-templates
    ```
 
-3. Uložte nastavení, vraťte se do **Apps** a vyhledejte **VERSE-TRADE**
-   nebo **OpenAdvent**.
+3. Uložte nastavení, vraťte se do **Apps** a vyhledejte **VERSE-TRADE**,
+   **OpenAdvent** nebo **Dispecinksim**.
 4. Klikněte na **Install**, zkontrolujte port a appdata cestu a dejte **Apply**.
 5. Otevřete WebUI a první nastavení dokončete jednorázovým tokenem
    ze souboru `setup-token.txt` v appdata složce.
