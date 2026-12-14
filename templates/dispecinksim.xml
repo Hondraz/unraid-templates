@@ -13,20 +13,21 @@
   <Category>GameServers:</Category>
   <WebUI>http://[IP]:[PORT:8091]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Hondraz/unraid-templates/main/templates/dispecinksim.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/Hondraz/Dispecinksim/main/assets/icon.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/Hondraz/Dispecinksim/main/assets/icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
   <DateInstalled/>
   <DonateText/>
   <DonateLink/>
-  <Description>EN: Requires a MariaDB/MySQL database. Set DB_HOST, DB_NAME, DB_USER and DB_PASS to your database; migrations run automatically on first start.[br][br]CZ: Vyžaduje MariaDB/MySQL databázi. Nastavte DB_HOST, DB_NAME, DB_USER a DB_PASS na svou databázi; migrace proběhnou automaticky při prvním startu.</Description>
+  <Description>EN: Single container with bundled MariaDB — just set the port and appdata path, migrations run automatically on first start. Optionally set DB_HOST to use your own external MariaDB/MySQL instead.[br][br]CZ: Jeden kontejner s vestavěnou MariaDB — stačí nastavit port a cestu appdata, migrace proběhnou automaticky při prvním startu. Volitelně nastavte DB_HOST pro vlastní externí MariaDB/MySQL.</Description>
   <Config Name="WebUI Port" Target="80" Default="8091" Mode="tcp" Description="Port webového rozhraní / Web interface port" Type="Port" Display="always" Required="true" Mask="false">8091</Config>
-  <Config Name="DB_HOST" Target="DB_HOST" Default="mariadb" Mode="" Description="Host MariaDB/MySQL databáze / MariaDB/MySQL database host" Type="Variable" Display="always" Required="true" Mask="false">mariadb</Config>
+  <Config Name="AppData" Target="/config" Default="/mnt/user/appdata/dispecinksim" Mode="rw" Description="Data hry a vestavěné databáze / Game and bundled database data" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/dispecinksim</Config>
+  <Config Name="DB_HOST" Target="DB_HOST" Default="" Mode="" Description="Prázdné = vestavěná MariaDB; vyplňte jen pro externí DB / Empty = bundled MariaDB; set only for external DB" Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <Config Name="DB_PORT" Target="DB_PORT" Default="3306" Mode="" Description="Port databáze / Database port" Type="Variable" Display="advanced" Required="false" Mask="false">3306</Config>
-  <Config Name="DB_NAME" Target="DB_NAME" Default="dispecink_izs_msk" Mode="" Description="Název databáze / Database name" Type="Variable" Display="always" Required="true" Mask="false">dispecink_izs_msk</Config>
-  <Config Name="DB_USER" Target="DB_USER" Default="dispecink" Mode="" Description="Uživatel databáze / Database user" Type="Variable" Display="always" Required="true" Mask="false">dispecink</Config>
-  <Config Name="DB_PASS" Target="DB_PASS" Default="" Mode="" Description="Heslo databáze / Database password" Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="DB_NAME" Target="DB_NAME" Default="dispecink_izs_msk" Mode="" Description="Název databáze / Database name" Type="Variable" Display="advanced" Required="false" Mask="false">dispecink_izs_msk</Config>
+  <Config Name="DB_USER" Target="DB_USER" Default="dispecink" Mode="" Description="Uživatel databáze / Database user" Type="Variable" Display="advanced" Required="false" Mask="false">dispecink</Config>
+  <Config Name="DB_PASS" Target="DB_PASS" Default="" Mode="" Description="Heslo databáze (prázdné = vygeneruje se do appdata) / Database password (empty = generated into appdata)" Type="Variable" Display="advanced" Required="false" Mask="true"/>
   <Config Name="SMTP_HOST" Target="SMTP_HOST" Default="" Mode="" Description="SMTP server pro ověřovací e-maily / SMTP server for verification e-mails" Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <Config Name="SMTP_PORT" Target="SMTP_PORT" Default="465" Mode="" Description="SMTP port" Type="Variable" Display="advanced" Required="false" Mask="false">465</Config>
   <Config Name="SMTP_USER" Target="SMTP_USER" Default="" Mode="" Description="SMTP uživatel / SMTP user" Type="Variable" Display="advanced" Required="false" Mask="false"/>
