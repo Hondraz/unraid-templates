@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>EN: Unraid templates by Hondraz. VERSE-TRADE is a self-hosted Star Citizen trading command center with cargo routes from UEX data, missions, capital, warehouses and Market Watch. OpenAdvent is a small self-hosted advent calendar with one surprise door per day. Both apps have an English and Czech interface. Support is provided through GitHub Issues. CZ: Unraid šablony od Hondraze. VERSE-TRADE je vlastní obchodní centrum pro Star Citizen s trasami z UEX dat, misemi, kapitálem, sklady a Market Watch. OpenAdvent je malý self-hosted adventní kalendář s jedním překvapením na každý den. Obě aplikace mají rozhraní v angličtině i češtině. Podpora probíhá přes GitHub Issues.</Profile>
+  <Icon>https://raw.githubusercontent.com/Hondraz/VERSE-TRADE/main/verse-icon.svg</Icon>
+  <WebPage>https://github.com/Hondraz/unraid-templates</WebPage>
+  <Forum>https://github.com/Hondraz/unraid-templates/issues</Forum>
+</CommunityApplications>
