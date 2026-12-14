@@ -33,7 +33,7 @@
 | 🚀 **VERSE-TRADE** | Self-hosted Star Citizen trading command center — cargo routes from UEX data, missions, capital, warehouses, Market Watch and Datarunner reports. | Vlastní obchodní centrum pro Star Citizen — trasy z UEX dat, mise, kapitál, sklady, Market Watch a Datarunner reporty. | [GitHub](https://github.com/Hondraz/VERSE-TRADE) · [Template](templates/verse-trade.xml) |
 | 🎁 **OpenAdvent** | Small self-hosted advent calendar — one surprise door per day with a letter, hiding-place clue, voucher, riddle or photo/video link. | Malý self-hosted adventní kalendář — každý den jedno překvapení s dopisem, nápovědou ke schovce, poukazem, hádankou nebo odkazem na fotku/video. | [GitHub](https://github.com/Hondraz/OpenAdvent) · [Template](templates/openadvent.xml) |
 
-| 🚑 **Dispecinksim** | Web dispatch simulator for the Integrated Rescue System of the Moravian-Silesian Region — text calls, 3D map, ambulance/fire/police units and shift score. Demo at dispecink.hondrazlab.fun. | Webový simulátor dispečinku IZS Moravskoslezského kraje — textové hovory, 3D mapa, jednotky ZZS/HZS/PČR a skóre směny. Demo na dispecink.hondrazlab.fun. | [GitHub](https://github.com/Hondraz/Dispecinksim) · [Demo](https://dispecink.hondrazlab.fun) · [Template](templates/dispecinksim.xml) |
+| 🚓 **Dispečink PČR MSK** | Full police dispatch game for the Moravian-Silesian Region — patrols, checks, searches, multiplayer districts, 3D map. Play at dispecink.hondrazlab.fun. | Plná hra dispečinku Policie ČR pro Moravskoslezský kraj — hlídky, lustrace, pátrání, multiplayer podle okresů, 3D mapa. Hraj na dispecink.hondrazlab.fun. | [GitHub](https://github.com/Hondraz/Dispecinksim) · [Play](https://dispecink.hondrazlab.fun) · [Template](templates/dispecinksim.xml) |
 
 ---
 

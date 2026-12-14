@@ -9,7 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/Hondraz/Dispecinksim/issues</Support>
   <Project>https://github.com/Hondraz/Dispecinksim</Project>
-  <Overview>EN: Web dispatch simulator game for the Integrated Rescue System of the Moravian-Silesian Region, in the style of 112 Operator. Take text emergency calls, dispatch ambulance, fire and police units on a 3D map, decide on hospital transport and get a shift score report. Play one service while bots cover the rest. Interface in English and Czech. Demo: https://dispecink.hondrazlab.fun[br][br]CZ: Webová simulační hra dispečinku IZS Moravskoslezského kraje ve stylu 112 Operator. Přijímejte textové tísňové hovory, vysílejte jednotky ZZS, HZS a PČR na 3D mapě, rozhodujte o transportu do nemocnice a na konci směny dostanete report se skóre. Hrajete jednu složku, zbytek doplní boti. Rozhraní v angličtině i češtině. Demo: https://dispecink.hondrazlab.fun</Overview>
+  <Overview>EN: Dispecink PCR MSK — full police dispatch game for the Moravian-Silesian Region, 112 Operator style. OOP patrols, traffic, public-order, one SWAT team, dog handlers, detectives, checks, searches, multiplayer districts, 3D map, CZ/EN. Play: https://dispecink.hondrazlab.fun[br][br]CZ: Dispečink PČR MSK — plná hra dispečinku Policie ČR pro Moravskoslezský kraj ve stylu 112 Operator. Hlídky OOP, dopravka, pořádková, jedna zásahovka, psovodi, kriminalisté, lustrace, pátrání, multiplayer podle okresů, 3D mapa, CZ/EN. Hraj: https://dispecink.hondrazlab.fun</Overview>
   <Category>GameServers:</Category>
   <WebUI>http://[IP]:[PORT:8091]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Hondraz/unraid-templates/main/templates/dispecinksim.xml</TemplateURL>
@@ -27,4 +27,9 @@
   <Config Name="DB_NAME" Target="DB_NAME" Default="dispecink_izs_msk" Mode="" Description="Název databáze / Database name" Type="Variable" Display="always" Required="true" Mask="false">dispecink_izs_msk</Config>
   <Config Name="DB_USER" Target="DB_USER" Default="dispecink" Mode="" Description="Uživatel databáze / Database user" Type="Variable" Display="always" Required="true" Mask="false">dispecink</Config>
   <Config Name="DB_PASS" Target="DB_PASS" Default="" Mode="" Description="Heslo databáze / Database password" Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="SMTP_HOST" Target="SMTP_HOST" Default="" Mode="" Description="SMTP server pro ověřovací e-maily / SMTP server for verification e-mails" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="SMTP_PORT" Target="SMTP_PORT" Default="587" Mode="" Description="SMTP port" Type="Variable" Display="advanced" Required="false" Mask="false">587</Config>
+  <Config Name="SMTP_USER" Target="SMTP_USER" Default="" Mode="" Description="SMTP uživatel / SMTP user" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="SMTP_PASS" Target="SMTP_PASS" Default="" Mode="" Description="SMTP heslo / SMTP password" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+  <Config Name="SMTP_FROM" Target="SMTP_FROM" Default="dispecink@hondrazlab.fun" Mode="" Description="Odesílatel ověřovacích e-mailů / Verification e-mail sender" Type="Variable" Display="advanced" Required="false" Mask="false">dispecink@hondrazlab.fun</Config>
 </Container>
