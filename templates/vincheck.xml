@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>VINCheck</Name>
+  <Repository>ghcr.io/hondraz/vincheck:latest</Repository>
+  <Registry>https://ghcr.io</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Hondraz/VINCheck/issues</Support>
+  <Project>https://github.com/Hondraz/VINCheck</Project>
+  <Overview>EN: Check a car by VIN, ORV or TP — one field recognises the type, or photograph the VIN plate or document (read in your browser, never uploaded). Plain-language result: year, engine, fuel, colour, technical inspection, owners, import and warnings, EN/CZ. Live: https://vin.hondrazlab.fun[br][br]CZ: Prověř auto podle VIN, ORV nebo TP — jedno pole pozná typ, nebo vyfoť VIN štítek či doklad (čte se v prohlížeči, nikam se neposílá). Výsledek v lidské řeči: rok, motor, palivo, barva, STK, vlastníci, dovoz a varování, EN/CZ. Živě: https://vin.hondrazlab.fun</Overview>
+  <Category>Tools:</Category>
+  <WebUI>http://[IP]:[PORT:8092]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/Hondraz/unraid-templates/main/templates/vincheck.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Hondraz/VINCheck/main/icon.svg</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Description>EN: Set the port and appdata path. Register a free API key at dataovozidlech.cz/registraceapi and paste it in the web UI Settings (protected by ADMIN_PASSWORD or the setup token in appdata) or as DATAOVOZIDLECH_API_KEY. Without a key it runs in demo mode.[br][br]CZ: Nastavte port a cestu appdata. API klíč si zdarma zaregistrujte na dataovozidlech.cz/registraceapi a vložte ho ve webovém UI v Nastavení (chráněno ADMIN_PASSWORD nebo setup tokenem v appdata) nebo jako DATAOVOZIDLECH_API_KEY. Bez klíče běží demo režim.</Description>
+  <Config Name="WebUI Port" Target="8092" Default="8092" Mode="tcp" Description="Port webového rozhraní / Web interface port" Type="Port" Display="always" Required="true" Mask="false">8092</Config>
+  <Config Name="AppData" Target="/data" Default="/mnt/user/appdata/vincheck" Mode="rw" Description="Cache a nastavení / Cache and settings" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/vincheck</Config>
+  <Config Name="DATAOVOZIDLECH_API_KEY" Target="DATAOVOZIDLECH_API_KEY" Default="" Mode="" Description="API klíč registru vozidel (prázdné = demo, nebo vložte v Nastavení ve web UI) / Vehicle register API key (empty = demo, or set in web UI Settings)" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+  <Config Name="ADMIN_PASSWORD" Target="ADMIN_PASSWORD" Default="" Mode="" Description="Heslo pro Nastavení ve web UI (prázdné = setup token v appdata) / Password for web UI Settings (empty = setup token in appdata)" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+  <Config Name="EQUIPMENT_API_URL" Target="EQUIPMENT_API_URL" Default="" Mode="" Description="Volitelný legální poskytovatel výbavy z výroby, {vin} zástupce / Optional lawful factory-equipment provider, {vin} placeholder" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="EQUIPMENT_API_KEY" Target="EQUIPMENT_API_KEY" Default="" Mode="" Description="Klíč poskytovatele výbavy / Equipment provider key" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+  <Config Name="TZ" Target="TZ" Default="Europe/Prague" Mode="" Description="Časové pásmo / Timezone" Type="Variable" Display="advanced" Required="false" Mask="false">Europe/Prague</Config>
+</Container>

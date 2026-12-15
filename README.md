@@ -35,6 +35,8 @@
 
 | 🚓 **Dispečink PČR MSK** | Full police dispatch game for the Moravian-Silesian Region — patrols, checks, searches, multiplayer districts, 3D map. Play at dispecink.hondrazlab.fun. | Plná hra dispečinku Policie ČR pro Moravskoslezský kraj — hlídky, lustrace, pátrání, multiplayer podle okresů, 3D mapa. Hraj na dispecink.hondrazlab.fun. | [GitHub](https://github.com/Hondraz/Dispecinksim) · [Play](https://dispecink.hondrazlab.fun) · [Template](templates/dispecinksim.xml) |
 
+| 🚗 **VINCheck** | Check a car by VIN, ORV or TP, or photograph the plate/document. Plain-language result with inspection, owners and warnings. Live at vin.hondrazlab.fun. | Prověř auto podle VIN, ORV nebo TP, nebo vyfoť štítek či doklad. Výsledek v lidské řeči se STK, vlastníky a varováními. Živě na vin.hondrazlab.fun. | [GitHub](https://github.com/Hondraz/VINCheck) · [Live](https://vin.hondrazlab.fun) · [Template](templates/vincheck.xml) |
+
 ---
 
 ## 🇬🇧 English
@@ -69,7 +71,7 @@ Data zůstávají v appdata složce na vašem serveru — pravidelně ji zálohu
    ```
 
 3. Save the settings, return to **Apps** and search for **VERSE-TRADE**,
-   **OpenAdvent** or **Dispecinksim**.
+   **OpenAdvent**, **Dispecinksim** or **VINCheck**.
 4. Click **Install**, check the port and appdata path, then **Apply**.
 5. Open the WebUI and finish first-time setup with the one-time token
    from `setup-token.txt` in the appdata folder.
@@ -86,7 +88,7 @@ Updates appear in the Docker tab whenever a new image is published.
    ```
 
 3. Uložte nastavení, vraťte se do **Apps** a vyhledejte **VERSE-TRADE**,
-   **OpenAdvent** nebo **Dispecinksim**.
+   **OpenAdvent**, **Dispecinksim** nebo **VINCheck**.
 4. Klikněte na **Install**, zkontrolujte port a appdata cestu a dejte **Apply**.
 5. Otevřete WebUI a první nastavení dokončete jednorázovým tokenem
    ze souboru `setup-token.txt` v appdata složce.
